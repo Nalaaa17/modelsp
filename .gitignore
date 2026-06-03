@@ -1,0 +1,12 @@
+# Mengabaikan Folder Dataset (Audio & Gambar)
+dataset_audio/
+dataset_spectrogram/
+dataset_final/
+
+# Mengabaikan File Cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan Folder Environment
+venv/
+env/
